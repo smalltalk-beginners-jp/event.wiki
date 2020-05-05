@@ -41,20 +41,27 @@
 
 - 基本情報
   - https://ja.wikipedia.org/wiki/Smalltalk
-- Smalltalkエミュレータ
+- 1970年代～80年代初頭のSmalltalkを体験できるサイト
   - [ALTO + Smalltalk-72 (Chrome推奨)](https://lively-web.org/users/Dan/ALTO-Smalltalk-72.html)
   - [Smalltalk-78 (Chrome推奨)](https://lively-web.org/users/bert/Smalltalk-78.html)
   - [Mini Squeak 2.2 (Chrome推奨)](https://squeak.js.org/demo/simple.html#fullscreen)
-- Smalltalk処理系・関連ツール
-  - https://squeak.org/
-  - https://pharo.org/
-  - https://amber-lang.net/
-  - http://www.seaside.st/
+- 現行Smalltalk処理系と比較的有名なフレームワーク（他にも多数）
+  - [Squeak](https://squeak.org/) アラン・ケイが1970年代終わりに一度離れて以来、再び指導的立場で関わったSmalltalk処理系
+    - [Squeak Introduction Page!](http://www.mars.dti.ne.jp/~umejava/smalltalk/squeak/)  梅澤さんによるSqueak誕生の経緯
+  - [Pharo](https://pharo.org/) Squeakからフォークして作られた現時点で最も活発なSmalltalk処理系・コミュニティ
+    - [Pharo - success](https://pharo.org/success) 日本のスタートアップ(SORABITO社ALLSTOCKER)を含むPharo活用事例
+  - [VisualWorks](http://smalltalk.cincom.jp/main/products/visualworks/) ゼロックス社製Smalltalk-80の直系の子孫の商用処理系（現在Cincom社が開発・販売を継続）
+    - [成功事例](http://smalltalk.cincom.jp/main/successes/) Smalltalk商用処理系の活用事例
+  - [VA Smalltalk](https://www.instantiations.com/products/vasmalltalk/index.html) かつてIBMが開発・販売・VisualAge製品群とて展開していた独自のSmalltalk商用処理系（現在はInstantiations社が継承。南米に活発なコミュニティを持つ）
+  - [Amber](https://amber-lang.net/) Smalltalkファンにより/向けにJavaScriptへのトランスパイラーとして作られたSmalltalk
+  - [GNU Smalltalk](https://www.gnu.org/software/smalltalk/) Smalltalkファンにより/向けにUNIX系OSでスクリプト言語のように動くよう作られたSmalltalk
+  - [Seaside](http://www.seaside.st/) Smalltalkで作られた継続ベースのWebアプリケーションフレームワーク
+    - [SeasideへGO!!](https://www.ogis-ri.co.jp/otc/hiroba/technical/seaside/) 梅澤さんのSeaside解説とチュートリアル（非常に古いバージョン向けですが概要を理解するのに役立つ）
 - [アラン・ケイ](https://ja.wikipedia.org/wiki/アラン・ケイ)
-  - [［Kay 1972］ A Personal Computer for Children of All Ages](https://swikis.ddo.jp/abee/74)
-  - [［Kay 1975］ Personal Computing (PDF, 乱丁注意)](http://mnielsen.github.io/notes/kay/Personal_Computing_1975.pdf)
-  - [［Kay 1993］ The Early History Of Smalltalk](http://worrydream.com/EarlyHistoryOfSmalltalk/)
-  - [［Kay 2003］ “Software Engineering” an Oxymoron?](http://metatoys.org/oxymoron/oxymoron.html)
+  - [［Kay 1972］ A Personal Computer for Children of All Ages](https://swikis.ddo.jp/abee/74) 構想
+  - [［Kay 1975］ Personal Computing (PDF, 乱丁注意)](http://mnielsen.github.io/notes/kay/Personal_Computing_1975.pdf) 最初の成果報告
+  - [［Kay 1993］ The Early History Of Smalltalk](http://worrydream.com/EarlyHistoryOfSmalltalk/) 変遷の振り返り
+  - [［Kay 2003］ “Software Engineering” an Oxymoron?](http://metatoys.org/oxymoron/oxymoron.html) まとめ (元々はSqueakの宣伝のために書かれたもの)
 - DCIアーキテクチャ・BabyIDE
   - https://ja.wikipedia.org/wiki/トリグヴェ・リーンスカウク
   - https://sumim.hatenablog.com/entry/20100606/p1
