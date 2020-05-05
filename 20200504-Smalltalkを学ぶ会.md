@@ -63,4 +63,5 @@
 - その他
   - [Smalltalkの底を流れる設計思想/Daniel H. H. Ingalls](http://web.archive.org/web/20041016084842/http://marimpod.homeip.net/chomswiki/24)
   - [Pygmalion](https://twitter.com/sumim/status/1234881320439861248)
+  - [オブジェクト指向のハードコア](https://www.youtube.com/playlist?list=PLexu6XZhP0QDW5j2qzBYPxONnYomF9B86)
 
