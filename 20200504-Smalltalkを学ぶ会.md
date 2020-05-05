@@ -45,10 +45,11 @@
   - [ALTO + Smalltalk-72 (Chrome推奨)](https://lively-web.org/users/Dan/ALTO-Smalltalk-72.html)
   - [Smalltalk-78 (Chrome推奨)](https://lively-web.org/users/bert/Smalltalk-78.html)
   - [Mini Squeak 2.2 (Chrome推奨)](https://squeak.js.org/demo/simple.html#fullscreen)
-- Smalltalk処理系
+- Smalltalk処理系・関連ツール
   - https://squeak.org/
   - https://pharo.org/
   - https://amber-lang.net/
+  - http://www.seaside.st/
 - [アラン・ケイ](https://ja.wikipedia.org/wiki/アラン・ケイ)
   - [［Kay 1972］ A Personal Computer for Children of All Ages](https://swikis.ddo.jp/abee/74)
   - [［Kay 1975］ Personal Computing (PDF, 乱丁注意)](http://mnielsen.github.io/notes/kay/Personal_Computing_1975.pdf)
@@ -64,4 +65,4 @@
   - [Smalltalkの底を流れる設計思想/Daniel H. H. Ingalls](http://web.archive.org/web/20041016084842/http://marimpod.homeip.net/chomswiki/24)
   - [Pygmalion](https://twitter.com/sumim/status/1234881320439861248)
   - [オブジェクト指向のハードコア](https://www.youtube.com/playlist?list=PLexu6XZhP0QDW5j2qzBYPxONnYomF9B86)
-
+  - [Smalltalk-72で学ぶOOPの原点 Advent Calendar 2019](https://qiita.com/advent-calendar/2019/smalltalk-72)
